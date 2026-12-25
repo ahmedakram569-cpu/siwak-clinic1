@@ -1,0 +1,9 @@
+{
+  "name": "SIWAK Dental Clinic",
+  "short_name": "SIWAK",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": []
+}
